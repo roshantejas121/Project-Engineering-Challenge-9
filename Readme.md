@@ -270,3 +270,7 @@ This repository is a **structured engineering training system**, not just a coll
 > Feature implementers → System engineers
 
 Each milestone builds progressively toward real-world engineering capability, ensuring students can design, build, debug, and deploy scalable applications with confidence.
+
+## Completed Challenge 9 — Study Session Log
+
+The completed CRUD app for **Ship Your First Deployed CRUD App** is in [`Milestone 09/challenges 09`](Milestone%2009/challenges%2009/README.md). It includes a Vanilla JavaScript frontend, an Express API, persistent SQLite storage, the four required CRUD routes, validation, and automated integration tests.
